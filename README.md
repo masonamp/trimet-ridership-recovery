@@ -4,7 +4,11 @@ How has TriMet ridership recovered since 2019, and how does recovery differ by m
 
 This analysis covers TriMet's fixed-route bus and MAX light rail, which together make up over 98% of its ridership.
 
-**Status:** In progress. Data acquired, validated, and cleaned; SQL analysis, pandas validation, and charts complete.
+**Dashboard:** [TriMet Ridership Recovery on Tableau Public](https://public.tableau.com/app/profile/mason.hoppe/viz/TriMetRidershipRecovery/Dashboard1)
+
+[![TriMet ridership recovery dashboard](figures/tableau_dashboard.png)](https://public.tableau.com/app/profile/mason.hoppe/viz/TriMetRidershipRecovery/Dashboard1)
+
+**Status:** In progress. Data acquired, validated, and cleaned; SQL analysis, pandas validation, charts, and Tableau dashboard complete. Findings to be added.
 
 ## Questions
 
@@ -109,7 +113,7 @@ data/processed/   Cleaned TriMet data (trimet_monthly.csv) and analysis results 
 sql/              Analysis queries (DuckDB views, numbered in run order)
 sql/checks/       Check queries
 notebooks/        Validation, cleaning, SQL analysis, and charts
-figures/          Chart PNGs
+figures/          Chart PNGs and a dashboard screenshot
 requirements.txt  Python dependencies
 ```
 
